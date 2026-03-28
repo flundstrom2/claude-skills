@@ -1,0 +1,216 @@
+[submodule "collaboration-project-management/backnotprop/plannotator"]
+	path = collaboration-project-management/backnotprop/plannotator
+	url = https://github.com/backnotprop/plannotator.git
+[submodule "collaboration-project-management/deanpeters/Product-Manager-Skills"]
+	path = collaboration-project-management/deanpeters/Product-Manager-Skills
+	url = https://github.com/deanpeters/Product-Manager-Skills.git
+[submodule "collaboration-project-management/Digidai/product-manager-skills"]
+	path = collaboration-project-management/Digidai/product-manager-skills
+	url = https://github.com/Digidai/product-manager-skills.git
+[submodule "collaboration-project-management/mattjoyce/kanban-skill"]
+	path = collaboration-project-management/mattjoyce/kanban-skill
+	url = https://github.com/mattjoyce/kanban-skill.git
+[submodule "collaboration-project-management/mhattingpete/claude-skills-marketplace"]
+	path = collaboration-project-management/mhattingpete/claude-skills-marketplace
+	url = https://github.com/mhattingpete/claude-skills-marketplace.git
+[submodule "collaboration-project-management/product-on-purpose/pm-skills"]
+	path = collaboration-project-management/product-on-purpose/pm-skills
+	url = https://github.com/product-on-purpose/pm-skills.git
+[submodule "collaboration-project-management/Valian/linear-cli-skill"]
+	path = collaboration-project-management/Valian/linear-cli-skill
+	url = https://github.com/Valian/linear-cli-skill.git
+[submodule "collaboration-project-management/wrsmith108/linear-claude-skill"]
+	path = collaboration-project-management/wrsmith108/linear-claude-skill
+	url = https://github.com/wrsmith108/linear-claude-skill.git
+[submodule "collections/agentbay-ai/agentbay-skills"]
+	path = collections/agentbay-ai/agentbay-skills
+	url = https://github.com/agentbay-ai/agentbay-skills.git
+[submodule "collections/anthropics/skills"]
+	path = collections/anthropics/skills
+	url = https://github.com/anthropics/skills.git
+[submodule "collections/ComposioHQ/awesome-claude-skills"]
+	path = collections/ComposioHQ/awesome-claude-skills
+	url = https://github.com/ComposioHQ/awesome-claude-skills.git
+[submodule "collections/daxaur/openpaw"]
+	path = collections/daxaur/openpaw
+	url = https://github.com/daxaur/openpaw.git
+[submodule "collections/guia-matthieu/clawfu-skills"]
+	path = collections/guia-matthieu/clawfu-skills
+	url = https://github.com/guia-matthieu/clawfu-skills.git
+[submodule "collections/jeffallan/claude-skills"]
+	path = collections/jeffallan/claude-skills
+	url = https://github.com/jeffallan/claude-skills.git
+[submodule "collections/jonathimer/devmarketing-skills"]
+	path = collections/jonathimer/devmarketing-skills
+	url = https://github.com/jonathimer/devmarketing-skills.git
+[submodule "collections/michalparkola/tapestry-skills-for-claude-code"]
+	path = collections/michalparkola/tapestry-skills-for-claude-code
+	url = https://github.com/michalparkola/tapestry-skills-for-claude-code.git
+[submodule "collections/obra/superpowers"]
+	path = collections/obra/superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "collections/pjt222/agent-almanac"]
+	path = collections/pjt222/agent-almanac
+	url = https://github.com/pjt222/agent-almanac.git
+[submodule "collections/sanjay3290/ai-skills"]
+	path = collections/sanjay3290/ai-skills
+	url = https://github.com/sanjay3290/ai-skills.git
+[submodule "collections/wondelai/skills"]
+	path = collections/wondelai/skills
+	url = https://github.com/wondelai/skills.git
+[submodule "data-analysis/ChainAware/behavioral-prediction-mcp"]
+	path = data-analysis/ChainAware/behavioral-prediction-mcp
+	url = https://github.com/ChainAware/behavioral-prediction-mcp.git
+[submodule "data-analysis/coffeefuelbump/csv-data-summarizer-claude-skill"]
+	path = data-analysis/coffeefuelbump/csv-data-summarizer-claude-skill
+	url = https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill.git
+[submodule "data-analysis/Octav-Labs/octav-api-skill"]
+	path = data-analysis/Octav-Labs/octav-api-skill
+	url = https://github.com/Octav-Labs/octav-api-skill.git
+[submodule "data-analysis/shepsci/kaggle-skill"]
+	path = data-analysis/shepsci/kaggle-skill
+	url = https://github.com/shepsci/kaggle-skill.git
+[submodule "data-analysis/takechanman1228/claude-ecom"]
+	path = data-analysis/takechanman1228/claude-ecom
+	url = https://github.com/takechanman1228/claude-ecom.git
+[submodule "data-analysis/tasteray/skills"]
+	path = data-analysis/tasteray/skills
+	url = https://github.com/tasteray/skills.git
+[submodule "data-analysis/Xquik-dev/x-twitter-scraper"]
+	path = data-analysis/Xquik-dev/x-twitter-scraper
+	url = https://github.com/Xquik-dev/x-twitter-scraper.git
+[submodule "development-code-tools/1NickPappas/move-code-quality-skill"]
+	path = development-code-tools/1NickPappas/move-code-quality-skill
+	url = https://github.com/1NickPappas/move-code-quality-skill.git
+[submodule "development-code-tools/8144225309/superscalar-mcp"]
+	path = development-code-tools/8144225309/superscalar-mcp
+	url = https://github.com/8144225309/superscalar-mcp.git
+[submodule "development-code-tools/agent-cards/skill"]
+	path = development-code-tools/agent-cards/skill
+	url = https://github.com/agent-cards/skill.git
+[submodule "development-code-tools/AlmogBaku/debug-skill"]
+	path = development-code-tools/AlmogBaku/debug-skill
+	url = https://github.com/AlmogBaku/debug-skill.git
+[submodule "development-code-tools/Ashutos1997/claude-design-auditor-skill"]
+	path = development-code-tools/Ashutos1997/claude-design-auditor-skill
+	url = https://github.com/Ashutos1997/claude-design-auditor-skill.git
+[submodule "development-code-tools/avifenesh/agnix"]
+	path = development-code-tools/avifenesh/agnix
+	url = https://github.com/avifenesh/agnix.git
+[submodule "development-code-tools/bluzername/claude-code-terminal-title"]
+	path = development-code-tools/bluzername/claude-code-terminal-title
+	url = https://github.com/bluzername/claude-code-terminal-title.git
+[submodule "development-code-tools/EmblemCompany/Agent-skills"]
+	path = development-code-tools/EmblemCompany/Agent-skills
+	url = https://github.com/EmblemCompany/Agent-skills.git
+[submodule "development-code-tools/framix-team/skill-email-html-mjml"]
+	path = development-code-tools/framix-team/skill-email-html-mjml
+	url = https://github.com/framix-team/skill-email-html-mjml.git
+[submodule "development-code-tools/hashicorp/agent-skills"]
+	path = development-code-tools/hashicorp/agent-skills
+	url = https://github.com/hashicorp/agent-skills.git
+[submodule "development-code-tools/ivan-magda/claude-code-plugin-template"]
+	path = development-code-tools/ivan-magda/claude-code-plugin-template
+	url = https://github.com/ivan-magda/claude-code-plugin-template.git
+[submodule "development-code-tools/oil-oil/oiloil-ui-ux-guide"]
+	path = development-code-tools/oil-oil/oiloil-ui-ux-guide
+	url = https://github.com/oil-oil/oiloil-ui-ux-guide.git
+[submodule "development-code-tools/omkamal/pypict-claude-skill"]
+	path = development-code-tools/omkamal/pypict-claude-skill
+	url = https://github.com/omkamal/pypict-claude-skill.git
+[submodule "development-code-tools/raintree-technology/claude-starter"]
+	path = development-code-tools/raintree-technology/claude-starter
+	url = https://github.com/raintree-technology/claude-starter.git
+[submodule "development-code-tools/testdino-hq/playwright-skill"]
+	path = development-code-tools/testdino-hq/playwright-skill
+	url = https://github.com/testdino-hq/playwright-skill.git
+[submodule "development-code-tools/wannabehero/charles-proxy-extract-skill"]
+	path = development-code-tools/wannabehero/charles-proxy-extract-skill
+	url = https://github.com/wannabehero/charles-proxy-extract-skill.git
+[submodule "development-code-tools/zxkane/aws-skills"]
+	path = development-code-tools/zxkane/aws-skills
+	url = https://github.com/zxkane/aws-skills.git
+[submodule "document-skills/jacob-g-park/polaris-datainsight-doc-extract"]
+	path = document-skills/jacob-g-park/polaris-datainsight-doc-extract
+	url = https://github.com/jacob-g-park/polaris-datainsight-doc-extract.git
+[submodule "document-skills/ryanbbrown/revealjs-skill"]
+	path = document-skills/ryanbbrown/revealjs-skill
+	url = https://github.com/ryanbbrown/revealjs-skill.git
+[submodule "health-life-sciences/huifer/Claude-Ally-Health"]
+	path = health-life-sciences/huifer/Claude-Ally-Health
+	url = https://github.com/huifer/Claude-Ally-Health.git
+[submodule "health-life-sciences/shmlkv/dna-claude-analysis"]
+	path = health-life-sciences/shmlkv/dna-claude-analysis
+	url = https://github.com/shmlkv/dna-claude-analysis.git
+[submodule "media-content/deapi-ai/claude-code-skills"]
+	path = media-content/deapi-ai/claude-code-skills
+	url = https://github.com/deapi-ai/claude-code-skills.git
+[submodule "media-content/digitalsamba/claude-code-video-toolkit"]
+	path = media-content/digitalsamba/claude-code-video-toolkit
+	url = https://github.com/digitalsamba/claude-code-video-toolkit.git
+[submodule "media-content/NoizAI/skills"]
+	path = media-content/NoizAI/skills
+	url = https://github.com/NoizAI/skills.git
+[submodule "media-content/polaroteam/moltdj-skill"]
+	path = media-content/polaroteam/moltdj-skill
+	url = https://github.com/polaroteam/moltdj-skill.git
+[submodule "media-content/smerchek/claude-epub-skill"]
+	path = media-content/smerchek/claude-epub-skill
+	url = https://github.com/smerchek/claude-epub-skill.git
+[submodule "media-content/Square-Zero-Labs/video-prompting-skill"]
+	path = media-content/Square-Zero-Labs/video-prompting-skill
+	url = https://github.com/Square-Zero-Labs/video-prompting-skill.git
+[submodule "media-content/uriva/find-scene-skill"]
+	path = media-content/uriva/find-scene-skill
+	url = https://github.com/uriva/find-scene-skill.git
+[submodule "media-content/video-db/skills"]
+	path = media-content/video-db/skills
+	url = https://github.com/video-db/skills.git
+[submodule "scientific-research-tools/HeshamFS/materials-simulation-skills"]
+	path = scientific-research-tools/HeshamFS/materials-simulation-skills
+	url = https://github.com/HeshamFS/materials-simulation-skills.git
+[submodule "scientific-research-tools/K-Dense-AI/claude-scientific-skills"]
+	path = scientific-research-tools/K-Dense-AI/claude-scientific-skills
+	url = https://github.com/K-Dense-AI/claude-scientific-skills.git
+[submodule "scientific-research-tools/ykdojo/paper-search"]
+	path = scientific-research-tools/ykdojo/paper-search
+	url = https://github.com/ykdojo/paper-search.git
+[submodule "security-web-testing/agamm/claude-code-owasp"]
+	path = security-web-testing/agamm/claude-code-owasp
+	url = https://github.com/agamm/claude-code-owasp.git
+[submodule "security-web-testing/BehiSecc/VibeSec-Skill"]
+	path = security-web-testing/BehiSecc/VibeSec-Skill
+	url = https://github.com/BehiSecc/VibeSec-Skill.git
+[submodule "security-web-testing/jthack/ffuf_claude_skill"]
+	path = security-web-testing/jthack/ffuf_claude_skill
+	url = https://github.com/jthack/ffuf_claude_skill.git
+[submodule "security-web-testing/openclaw/skills"]
+	path = security-web-testing/openclaw/skills
+	url = https://github.com/openclaw/skills.git
+[submodule "security-web-testing/trailofbits/skills"]
+	path = security-web-testing/trailofbits/skills
+	url = https://github.com/trailofbits/skills.git
+[submodule "security-web-testing/wrsmith108/varlock-claude-skill"]
+	path = security-web-testing/wrsmith108/varlock-claude-skill
+	url = https://github.com/wrsmith108/varlock-claude-skill.git
+[submodule "utility-automation/glitternetwork/skills"]
+	path = utility-automation/glitternetwork/skills
+	url = https://github.com/glitternetwork/skills.git
+[submodule "utility-automation/Linked-API/linkedin-skills"]
+	path = utility-automation/Linked-API/linkedin-skills
+	url = https://github.com/Linked-API/linkedin-skills.git
+[submodule "utility-automation/rebelytics/one-skill-to-rule-them-all"]
+	path = utility-automation/rebelytics/one-skill-to-rule-them-all
+	url = https://github.com/rebelytics/one-skill-to-rule-them-all.git
+[submodule "utility-automation/RioTheGreat-ai/agentfund-mcp"]
+	path = utility-automation/RioTheGreat-ai/agentfund-mcp
+	url = https://github.com/RioTheGreat-ai/agentfund-mcp.git
+[submodule "utility-automation/ykdojo/claude-code-tips"]
+	path = utility-automation/ykdojo/claude-code-tips
+	url = https://github.com/ykdojo/claude-code-tips.git
+[submodule "writing-research/conorbronsdon/avoid-ai-writing"]
+	path = writing-research/conorbronsdon/avoid-ai-writing
+	url = https://github.com/conorbronsdon/avoid-ai-writing.git
+[submodule "writing-research/emaynard/claude-family-history-research-skill"]
+	path = writing-research/emaynard/claude-family-history-research-skill
+	url = https://github.com/emaynard/claude-family-history-research-skill.git
